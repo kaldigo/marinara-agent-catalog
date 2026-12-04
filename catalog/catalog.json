@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T06:08:23.536Z",
+  "generatedAt": "2026-12-04T15:05:20.139Z",
   "packages": [
     {
       "manifest": {
@@ -5102,7 +5102,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artwork/agent-covers/hierarchical-maps.png",
       "artifact": {
         "url": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artifacts/hierarchical-maps-1.5.12.zip",
-        "sha256": "230218fbc9d8d155336e45cbfddc01af8e9a2df55c2e397c12e4c9234ab684eb",
+        "sha256": "36cfa0094a1cbbf3851d072082b9c9f809cb647b5b1e080d2d61a49ee5113af9",
         "bytes": 166087
       },
       "documentationUrl": "https://github.com/kaldigo/marinara-agent-catalog#hierarchical-maps"
@@ -5193,7 +5193,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artwork/agent-covers/better-impersonate.png",
       "artifact": {
         "url": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artifacts/better-impersonate-3.0.3.zip",
-        "sha256": "5e5d49399d09edcaf1cd7d1b1c830b32ee97e895f5e56abafc8556661c9ec9b0",
+        "sha256": "14cfdd18ccc34cb7c5c22784e50da22e31e53829f652051f2c425c563efb98b8",
         "bytes": 22590
       },
       "documentationUrl": "https://github.com/kaldigo/marinara-agent-catalog#better-impersonate"
