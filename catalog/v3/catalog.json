@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:12:51.355Z",
+  "generatedAt": "2026-12-25T10:47:58.076Z",
   "packages": [
     {
       "manifest": {
@@ -5203,7 +5203,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artwork/agent-covers/hierarchical-maps.png",
       "artifact": {
         "url": "https://raw.githubusercontent.com/kaldigo/marinara-agent-catalog/main/artifacts/hierarchical-maps-1.5.12.zip",
-        "sha256": "ca9c8fc8ec1bfaac58395767736ab2f0f3c673d4b14bdf5dd9f93bbffec5f7a1",
+        "sha256": "2de0dc1713f193b5dc23869d382fd7c81afde8cfa18e2a0b39b6d6ade4eec9d8",
         "bytes": 166087
       },
       "documentationUrl": "https://github.com/kaldigo/marinara-agent-catalog#hierarchical-maps"
